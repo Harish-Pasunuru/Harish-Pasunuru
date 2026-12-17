@@ -1,7 +1,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:112240,100:0891B2&height=230&section=header&text=Pasunuru%20Harish&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20AI%20%26%20ML%20Student&descAlignY=58&descSize=17" width="100%" alt="Profile banner"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:112240,100:0891B2&height=230&section=header&text=Pasunuru%20Harish&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20AI%20and%20ML%20Student&descAlignY=58&descSize=17" width="100%" alt="Profile banner"/>
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Aspiring+Frontend+Developer;Artificial+Intelligence+%26+Machine+Learning;Building+Modern+Web+Applications;Exploring+AI-Powered+Solutions;Learn+%7C+Build+%7C+Innovate" alt="Developer introduction"/>
 
