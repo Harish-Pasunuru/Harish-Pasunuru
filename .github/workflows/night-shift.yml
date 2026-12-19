@@ -1,0 +1,42 @@
+name: Night Shift
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 4 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/night-shift.yml'
+      - 'night-shift/activity.py'
+
+permissions:
+  contents: write
+
+concurrency: night-shift
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Draw contribution snake and stats
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: python3 night-shift/activity.py
+
+      - name: Publish activity only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add night-shift/activity.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh Night Shift activity"
+            git push origin HEAD:main
+          fi
