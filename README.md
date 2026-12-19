@@ -1,67 +1,62 @@
-<!-- HARI. — Original developer profile. The animation is hosted in this repository. -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Harish-Pasunuru/Harish-Pasunuru/main/assets/hari-hero.gif" width="100%" alt="Pasunuru Harish — aspiring frontend developer, web developer, and AI & ML student. Learn, build, innovate." />
-</p>
+![Pixel art of a metro crossing the Hyderabad skyline at dusk while a rooftop cat watches](./hyderabad.gif)
 
-<p align="center">
-  <a href="https://portifolio-liard-zeta.vercel.app/"><strong>Explore my portfolio ↗</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/harish-pasunuru-309819380">LinkedIn</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/Harish-Pasunuru?tab=repositories">Repositories</a>
-</p>
+## Hey, I’m Hari.
 
-## I build interfaces with intelligence behind them.
+I study AI & machine learning and build web apps with React. I like the parts of frontend development that you only notice when they break. Did your progress survive a refresh? Did that button count your click twice?
 
-I'm **Pasunuru Harish (Hari)**, a B.Tech student in Artificial Intelligence & Machine Learning and an aspiring frontend developer.
+### Can you spot the bug?
 
-I enjoy turning ideas into responsive interfaces, integrating AI APIs, and connecting the frontend to useful application logic. My goal is to build experiences that look good, feel intuitive, and solve real problems.
+During my VELOOP internship, I worked on a rewards dashboard that remembers your XP. Here’s a small puzzle inspired by it. You have **6,420 XP** and just earned **30**. What will the counter show?
 
-> **My approach:** Start with the user. Make it work. Make it clear. Keep improving.
+```js
+localStorage.setItem("xp", "6420")
+const xp = localStorage.getItem("xp")
+console.log(xp + 30)
+```
 
-## Selected work
+<details>
+<summary><strong>Reveal the output and the fix</strong></summary>
 
-The projects below represent my learning, development and collaboration across frontend, AI and full-stack applications.
+It prints <code>642030</code>. The browser returns the stored XP as a string, so JavaScript joins the two values. Convert the saved value to a number before adding the reward.
 
-| Project | What I worked on |
-| :--- | :--- |
-| **[VELOOP Rewards](https://github.com/Harish-Pasunuru/Veloop-rewards)** | Gamified rewards dashboard developed during my frontend internship. [Live demo ↗](https://veloop-rewards-liart.vercel.app/) |
-| **[CITYPULSE AI](https://github.com/Harish-Pasunuru/CITYPULSE-AI)** | AI-powered urban intelligence and environmental simulation platform. [Live demo ↗](https://citypulse-ai-mauve.vercel.app/) |
-| **[Find_Out](https://github.com/Harish-Pasunuru/Find_Out)** | Collaborative full-stack application; my contribution focused on frontend development. [Live demo ↗](https://findout-henna.vercel.app/) |
-| **[CareConnect](https://github.com/Harish-Pasunuru/CarecConnect)** | Hospital discovery using health concerns, location and multilingual support. [Live demo ↗](https://care-connect-rose-tau.vercel.app/) |
-| **[Siera AI](https://sieraaivercel.vercel.app/)** | Interactive personal AI assistant with AI API integration. |
-| **[EliteKart](https://github.com/Harish-Pasunuru/EliteKart)** | Shopping application with authentication, product listings, checkout and reviews. |
-| **[FleetFlow](https://github.com/Harish-Pasunuru/FleetFlow)** | Vehicle rental and tracking management system. [Live demo ↗](https://fleetflow-three-xi.vercel.app/) |
-| **FutureFlow AI** | AI-powered career recommendation platform currently in development. |
+```js
+const stored = Number(localStorage.getItem("xp") ?? 0)
+const xp = Number.isFinite(stored) ? stored : 0
+console.log(xp + 30) // 6450
+```
 
-## My toolkit
+One more thing I’d test is what happens when someone clicks **Claim** twice. Correct arithmetic alone won’t stop a duplicate reward.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Harish-Pasunuru/Harish-Pasunuru/main/assets/hari-toolkit.gif" width="100%" alt="Animated map of my tools: interfaces, application logic, application services and delivery." />
-</p>
+[Explore VELOOP Rewards](https://veloop-rewards-liart.vercel.app/)
 
-| Area | Technologies I've used |
-| :--- | :--- |
-| **Interfaces** | `HTML` · `CSS` · `JavaScript` · `React` |
-| **Logic & data** | `Python` · `SQL` |
-| **Application services** | `Supabase` · `Firebase` · `AI API integration` |
-| **Developer workflow** | `Git` · `GitHub` · `Vercel` |
+</details>
 
-## Beyond the code
+### What I’m working on
 
-- Completed a frontend development internship contributing to VELOOP Rewards.
-- Participate in hackathons to build collaboratively and explore practical solutions.
-- Currently growing my skills in responsive layouts, React, software engineering and AI integrations.
+**FutureFlow AI** · I’m building a career recommendation app. I’ve tested registration, password resets and protected routes. One question I’m exploring is how to explain *why* a career matches someone’s interests.
 
-## Development activity
+**[CityPulse AI](https://citypulse-ai-mauve.vercel.app/)** · What happens to a street as simulated rainfall increases? I’ve been working on ways to show waterlogging and road hazards together.
 
-My repositories and the native contribution history below reflect my actual GitHub activity.
+<details>
+<summary><strong>Open five more projects</strong></summary>
 
-[Explore my GitHub repositories ↗](https://github.com/Harish-Pasunuru?tab=repositories)
+- **[CareConnect](https://care-connect-rose-tau.vercel.app/)** helps people compare nearby hospitals by distance and health concern, with multilingual support.
+- **[Find_Out](https://findout-henna.vercel.app/)** was a team project. I worked on the React frontend that communicates with the backend API.
+- **[Siera AI](https://sieraaivercel.vercel.app/)** connects a chat interface to an AI model through an API.
+- **EliteKart** brings product browsing, reviews and checkout into one shopping flow.
+- **[FleetFlow](https://fleetflow-three-xi.vercel.app/)** tracks vehicle rentals, maintenance and payments.
+
+</details>
+
+<details>
+<summary><strong>Tools I’ve used</strong></summary>
+
+- Frontend · HTML, CSS, JavaScript, React
+- Data and services · Python, SQL, Firebase, Supabase, AI APIs
+- Development and deployment · Git, GitHub, Vercel
+
+</details>
 
 ---
 
-<p align="center">
-  <strong>Build something useful. Make the experience memorable.</strong><br/>
-  <sub>HARI. · Learn / Build / Innovate</sub>
-</p>
+[LinkedIn](https://www.linkedin.com/in/harish-pasunuru-309819380) · [Portfolio](https://portifolio-liard-zeta.vercel.app/) · [Repositories](https://github.com/Harish-Pasunuru?tab=repositories)
