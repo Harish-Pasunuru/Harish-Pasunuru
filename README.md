@@ -4,9 +4,13 @@
 
 I study AI & machine learning and build web apps with React. I like the parts of frontend development that you only notice when they break. Did your progress survive a refresh? Did that button count your click twice?
 
+<img align="right" width="40%" src="./night-shift/desk.gif" alt="Pixel coder typing beside a cat under the Hyderabad moon"/>
+
 ### Can you spot the bug?
 
 During my VELOOP internship, I worked on a rewards dashboard that remembers your XP. Here’s a small puzzle inspired by it. You have **6,420 XP** and just earned **30**. What will the counter show?
+
+<br clear="right"/>
 
 ```js
 localStorage.setItem("xp", "6420")
@@ -48,15 +52,14 @@ One more thing I’d test is what happens when someone clicks **Claim** twice. C
 
 </details>
 
-<details>
-<summary><strong>Tools I’ve used</strong></summary>
+### Tools I use
 
-- Frontend · HTML, CSS, JavaScript, React
-- Data and services · Python, SQL, Firebase, Supabase, AI APIs
-- Development and deployment · Git, GitHub, Vercel
+![HTML, CSS, JavaScript, React, Python, SQL, Supabase, Firebase, Git, GitHub, Vercel and AI API integration](./night-shift/tools.png)
 
-</details>
+### GitHub activity
 
----
+[![Public repositories, followers and a snake moving across my GitHub contribution calendar](./night-shift/activity.svg)](https://github.com/Harish-Pasunuru#year-list-container)
 
 [LinkedIn](https://www.linkedin.com/in/harish-pasunuru-309819380) · [Portfolio](https://portifolio-liard-zeta.vercel.app/) · [Repositories](https://github.com/Harish-Pasunuru?tab=repositories)
+
+![Dawn over the pixel city](./night-shift/dawn.png)
