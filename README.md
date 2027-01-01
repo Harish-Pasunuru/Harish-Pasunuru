@@ -60,6 +60,6 @@ One more thing I’d test is what happens when someone clicks **Claim** twice. C
 
 [![Public repositories, followers and a snake moving across my GitHub contribution calendar](./night-shift/activity.svg)](https://github.com/Harish-Pasunuru#year-list-container)
 
-[LinkedIn](https://www.linkedin.com/in/harish-pasunuru-309819380) · [Portfolio](https://portifolio-liard-zeta.vercel.app/) · [Repositories](https://github.com/Harish-Pasunuru?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/harish-pasunuru-309819380) · [Portfolio](https://smbportifolio.vercel.app/) · [Repositories](https://github.com/Harish-Pasunuru?tab=repositories)
 
 ![Dawn over the pixel city](./night-shift/dawn.png)
